@@ -2,40 +2,43 @@
 
 **Switch your website on for AI agents.**
 
-Your customers are starting to send their AI instead of visiting your site. Switchy gives your company its own agent, built from your website, that answers them and gets things done, inside the rules you set.
+Switchy builds your company its own agent from your website. Personal agents can ask, buy and act through it. You set the rules.
 
-[switchy.build](https://switchy.build) · [How it works](https://switchy.build/how-it-works) · [Pricing](https://switchy.build/pricing) · [Developers](https://switchy.build/developers)
+[Try your site](https://switchy.build/try) · [How it works](https://switchy.build/how-it-works) · [Pricing](https://switchy.build/pricing) · [Book a demo](https://switchy.build/demo)
 
 ## How it works
 
-1. **Enter your website.** Switchy reads your public pages and drafts what your agent can say. Nothing goes live until you publish it.
-2. **Set your rules.** Each action is set to never, ask first or allowed. Anything set to ask first waits for a person on your team.
-3. **Go live.** Your agent gets its own address. Your customers' personal agents talk to it there.
+1. **Enter your website.** Switchy reads your public pages and drafts what your agent may say.
+2. **Read the drafts.** Your agent answers only from what you publish.
+3. **Set the rules.** Each action is allowed, ask first or never.
+4. **Switch it on.** Your agent gets an address of its own.
 
-You can [try it with your own website](https://switchy.build/try) before you create an account.
+When your website changes, your agent follows. New prices wait for your yes.
+
+Customers can pay through your agent, after your yes. The money goes straight into your own Stripe account.
 
 ## For developers
 
-A business agent on Switchy is reachable over two open protocols:
+Your agent speaks two open protocols: Poppy (Personal Agent Protocol) and MCP (Model Context Protocol). Agent addresses are in private preview.
 
-- **Personal Agent Protocol (Poppy) 1.0** for conversations
-- **Model Context Protocol (MCP)** for tools
-
-Agent2Agent (A2A) is coming soon. The agent addresses are in private preview. Details are on the [developers page](https://switchy.build/developers).
+[Developers](https://switchy.build/developers) · [Reference](https://switchy.build/developers/reference)
 
 ## Pricing
 
-You pay per resolved conversation. The first 25 each month are free, then 0.50 each, in US dollars or euros. The Business plan is 149 a month with 500 included. Full details are on the [pricing page](https://switchy.build/pricing).
+You pay only for resolved conversations. Your first 5 are free, once.
 
-## Earlier open source work
+- **Pay as you go:** $0.50 each
+- **Business:** $149 a month with 500 included, then $0.30 each
 
-Until December 2026 Switchy was a memory layer and shared workspace for AI models. That product is closed, and its hosted API no longer answers. The repositories from that time stay here for reference:
+Prices exclude VAT or sales tax. Details are on the [pricing page](https://switchy.build/pricing).
 
-- [awesome-ai-memory](https://github.com/Switchy-AI/awesome-ai-memory): a curated list of memory tools, papers and patterns for AI systems
-- [switchy-examples](https://github.com/Switchy-AI/switchy-examples): integration examples for the old memory API
+## Earlier work
+
+Switchy started as a memory layer for AI models. These repositories are from that time and are not part of today's product:
+
+- [awesome-ai-memory](https://github.com/Switchy-AI/awesome-ai-memory): a curated list of memory tools, papers and patterns
+- [switchy-examples](https://github.com/Switchy-AI/switchy-examples): examples for the earlier memory API
 
 ## Contact
 
-[contact@switchy.build](mailto:contact@switchy.build) · [@switchy_ai](https://x.com/switchy_ai) · [LinkedIn](https://www.linkedin.com/company/switchy-ai)
-
-Switchy is built and run by Neurotech AI Solutions GmbH in Berlin. It is an independent product and is not affiliated with Sierra, Meta, OpenAI or Anthropic.
+[contact@switchy.build](mailto:contact@switchy.build) · [X](https://x.com/switchy_ai) · [LinkedIn](https://www.linkedin.com/company/switchy-ai)
