@@ -1,77 +1,44 @@
 # Switchy
 
-**The memory layer for multi-model AI.**
+**Switch your website on for AI agents.**
 
-One persistent, shared memory across every model, agent, and session. Drop-in API. Works with 450+ models via OpenRouter, or bring your own key.
+Switchy builds your company its own agent from your website. Personal agents can ask, buy and act through it. You set the rules.
 
-→ [switchy.build](https://switchy.build)  ·  [Docs](https://switchy.build/docs)  ·  [Blog](https://switchy.build/blog)  ·  [@switchy_ai](https://x.com/switchy_ai)
+[Try your site](https://switchy.build/try) · [How it works](https://switchy.build/how-it-works) · [Pricing](https://switchy.build/pricing) · [Book a demo](https://switchy.build/demo)
 
----
+## How it works
 
-## Why Switchy
+1. **Enter your website.** Switchy reads your public pages and drafts what your agent may say.
+2. **Read the drafts.** Your agent answers only from what you publish.
+3. **Set the rules.** Each action is allowed, ask first or never.
+4. **Switch it on.** Your agent gets an address of its own.
 
-Every serious AI product now runs multiple models — a reasoning model, a code model, an image model, embeddings. None of them share state. Teams end up rebuilding memory from scratch inside every product, and usually doing it badly.
+When your website changes, your agent follows. New prices wait for your yes.
 
-Switchy is memory as infrastructure. Four composable layers, one namespaced API, and an adaptation layer that translates context between modalities so text models and image models can finally share the same memory.
+Customers can pay through your agent, after your yes. The money goes straight into your own Stripe account.
 
-### The four layers
+## For developers
 
-- **Working memory** — session-scoped state with frame-based summaries
-- **Episodic memory** — persistent session recall, scored by recency, relevance, and importance, with decay
-- **Semantic memory** — LLM-extracted facts, preferences, and decisions, deduplicated and confidence-tracked
-- **Knowledge graph** — typed entities and relations, resolved across sessions
+Your agent speaks two open protocols: Poppy (Personal Agent Protocol) and MCP (Model Context Protocol). Agent addresses are in private preview.
 
-All four run in parallel on retrieval, token-budgeted per model.
+[Developers](https://switchy.build/developers) · [Reference](https://switchy.build/developers/reference)
 
----
+## Pricing
 
-## Open source
+You pay only for resolved conversations. Your first 5 are free, once.
 
-Public repositories in this org:
+- **Pay as you go:** $0.50 each
+- **Business:** $149 a month with 500 included, then $0.30 each
 
-- **[awesome-ai-memory](https://github.com/Switchy-AI/awesome-ai-memory)** — curated list of memory tools, papers, and patterns for AI systems
-- **[switchy-examples](https://github.com/Switchy-AI/switchy-examples)** — copy-pasteable integration examples for LangChain, LlamaIndex, Vercel AI SDK, CrewAI, and more
-- **[memory-bench](https://github.com/Switchy-AI/memory-bench)** — open benchmark for agent memory systems, with reproducible scores
+Prices exclude VAT or sales tax. Details are on the [pricing page](https://switchy.build/pricing).
 
-More coming. Contributions welcome.
+## Earlier work
 
----
+Switchy started as a memory layer for AI models. These repositories are from that time and are not part of today's product:
 
-## Integrations
+- [awesome-ai-memory](https://github.com/Switchy-AI/awesome-ai-memory): a curated list of memory tools, papers and patterns
+- [switchy-examples](https://github.com/Switchy-AI/switchy-examples): examples for the earlier memory API
 
-Switchy works everywhere your models do:
+## Contact
 
-- LangChain  ·  LlamaIndex  ·  Vercel AI SDK  ·  CrewAI  ·  OpenPipe
-- OpenAI  ·  Anthropic  ·  Google  ·  Mistral  ·  Llama  ·  450+ models via OpenRouter
-
-Bring your own OpenRouter key and pay nothing to us for model calls — we only charge for the memory layer.
-
----
-
-## Get started
-
-1. Sign up at [switchy.build](https://switchy.build) — free tier, no card
-2. Grab your API key from the dashboard
-3. `npm install @switchy/sdk` or `pip install switchy`
-
-```ts
-import { Switchy } from '@switchy/sdk';
-
-const memory = new Switchy({ apiKey: process.env.SWITCHY_API_KEY }).memory;
-
-await memory.write({ namespace: 'user_123', content: 'I prefer TypeScript over Python' });
-const context = await memory.buildContext({ namespace: 'user_123', query: 'help me write a function', modelType: 'chat' });
-```
-
----
-
-## Community
-
-- [@switchy_ai](https://x.com/switchy_ai) on X
-- [Switchy on LinkedIn](https://www.linkedin.com/company/switchy-ai)
-- [Dev.to](https://dev.to/switchy)
-- [Newsletter](https://switchy.build/newsletter) — weekly posts on AI memory, agent architecture, and lessons from building infrastructure in public
-
----
-
-*Switchy is a small team building memory infrastructure for AI. We ship in public, write honestly, and care about the craft.*
+[contact@switchy.build](mailto:contact@switchy.build) · [X](https://x.com/switchy_ai) · [LinkedIn](https://www.linkedin.com/company/switchy-ai)
