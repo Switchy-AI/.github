@@ -19,13 +19,13 @@ Customers can pay through your agent, after your yes. The money goes straight in
 
 ## For developers
 
-Your agent speaks two open protocols: Poppy (Personal Agent Protocol) and MCP (Model Context Protocol). Agent addresses are in private preview.
+Your agent speaks two open protocols: Poppy (Personal Agent Protocol) and MCP (Model Context Protocol).
 
 [Developers](https://switchy.build/developers) · [Reference](https://switchy.build/developers/reference)
 
 ## Pricing
 
-You pay only for resolved conversations. Your first 5 are free, once.
+You pay only for answered conversations. Your first 5 are free, once.
 
 - **Pay as you go:** $0.50 each
 - **Business:** $149 a month with 500 included, then $0.30 each
